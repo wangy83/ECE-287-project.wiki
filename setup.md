@@ -19,16 +19,13 @@ This part of code is state our input and output.
            HSYNC : out  STD_LOGIC;
            VSYNC : out  STD_LOGIC;
            RGB : out  STD_LOGIC_VECTOR (2 downto 0)
-			   
-		end TicTacToe	  );
-
-
+	   end TicTacToe	  );
 
 ****
 To list the signals,constants and import our keyboard and debounce codes.
 ****
 
-> architecture Behavioral of TicTacToe is
+>  architecture Behavioral of TicTacToe is
    component ps2_keyboard is
 	GENERIC(
     clk_freq              : INTEGER := 50_000_000; --system clock frequency in Hz
