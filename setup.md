@@ -16,8 +16,7 @@ This part of code is state our input and output.
            VSYNC : out  STD_LOGIC;
            RGB : out  STD_LOGIC_VECTOR (2 downto 0)
 			   
-			  );
-end TicTacToe;`
+		end TicTacToe	  );`
 
 
 
