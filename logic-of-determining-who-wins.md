@@ -1,8 +1,8 @@
 ****************
 This logic is to determine which player wins.Whoever get three of their balls in a row horizontally,vertically,or slant wins.Winner "01" represent as player 1,winner "10" represent as player 2. When reset button is pressed,the game is reset.
 ****************
-process(ClK)
-begin
+               process(ClK)
+               begin
 		if    A = 1 and B = 1 and C = 1 then
 			winner <= "01";
 		elsif D = 1 and E = 1 and F = 1 then
@@ -43,4 +43,4 @@ begin
 		winner <= "00";
 		end if;
 		
-end process;
+                end process;
