@@ -1,6 +1,7 @@
-****
+
 This part of code is state our input and output.
 ****
+
 `entity TicTacToe is
     Port ( CLK : in  STD_LOGIC;
 			  VGA_CLOCK : out STD_LOGIC;
@@ -19,7 +20,7 @@ This part of code is state our input and output.
 			  );
 end TicTacToe;`
 
-****
+
 To list the signals,constants and import our keyboard and debounce codes.
 ****
 `architecture Behavioral of TicTacToe is
