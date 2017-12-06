@@ -2,8 +2,8 @@
 This code is to display the colors of the squares and balls on screen,"111"represent color black, "000"represent color white, “011”as blue, "010"as green,when the reset button is pressed,the 9x9 matrix will display black,when reset is released it will turn white and when player press a button and move on the chessboard,once he/she choose a position it will appear blue ball,same logic as player 2,instead of displaying blue ball,player 2 will display green ball.
 ************
 
-raw:process(clk25, RST, hPos, vPos, videoOn)
-begin
+      raw:process(clk25, RST, hPos, vPos, videoOn)
+      begin
 	if(RST = '1')then
 		RGB <= "111";
 	elsif(clk25'event and clk25 = '1')then
@@ -102,4 +102,4 @@ begin
 			RGB <= "000";
 		end if;
 	end if;
-end process;
+     end process;
