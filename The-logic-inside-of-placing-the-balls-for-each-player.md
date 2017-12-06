@@ -3,8 +3,8 @@ Because our game's rule is whoever get three of their balls in a row horizontall
 The last reset statement is to reset the game.
 ****************
 
-process(CLK)
-   begin
+                 process(CLK)
+                 begin
 			x <= player1x;
 			y <= player1y;
 		if x = 0 and y = 0  then
@@ -92,4 +92,4 @@ process(CLK)
 	end if;
 	
 		
-   end process;
+        end process;
