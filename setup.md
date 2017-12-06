@@ -1,7 +1,7 @@
 ****
 This part of code is state our input and output.
 ****
-`entity TicTacToe is
+`   (entity TicTacToe is
     Port ( CLK : in  STD_LOGIC;
 			  VGA_CLOCK : out STD_LOGIC;
            RST : in  STD_LOGIC;
