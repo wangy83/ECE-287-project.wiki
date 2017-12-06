@@ -21,7 +21,7 @@ This part of code is state our input and output.
 ****
 To list the signals,constants and import our keyboard and debounce codes.
 ****
-`architecture Behavioral of TicTacToe is
+`       architecture Behavioral of TicTacToe is
         component ps2_keyboard is
 	GENERIC(
         clk_freq              : INTEGER := 50_000_000; --system clock frequency in Hz
