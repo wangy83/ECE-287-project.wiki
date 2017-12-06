@@ -1,5 +1,7 @@
 ****************   
-Because our game's rule is whoever get three of their balls in a row horizontally,slantly or vertically in the 9x9 matrix.
+Because our game's rule is whoever get three of their balls in a row horizontally,slant or vertically in the 9x9 matrix.We set a,b,c,d,e,f,g,h,i as variables in 3x3 matrix inside of our chessboard.We set x,y as coordinates A="00"=0,b="01"=1......to I="22",the logic inside each letter is that when player 1 have chosen his/her position and locked in,the square will appear a blue ball,same logic as player 2,instead of displaying blue ball,it displays green ball,we used elsif logic to complement the idea.
+The last reset statement is to reset the game.
+****************
 
 process(CLK)
    begin
