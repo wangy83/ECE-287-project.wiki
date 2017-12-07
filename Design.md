@@ -22,51 +22,7 @@ This code is to display the colors of the squares and balls on screen,"111"repre
 ************
 To limit each player's steps not going out of the chessboard.(9x9)
 ************
-       process(ps2_code1)
-       begin
-	
-	
-	if (ps2_code_new1'event and ps2_code_new1 = '1') then 
-	
-	if    player1x > 9 then
-		   player1x <= 0;
-	elsif player1x < 0 then
-			player1x <= 9;
-	end if;
-	
-	if    player1y > 9 then
-		   player1y <= 0;
-	elsif player1y < 0 then
-			player1y <= 9;
-	end if;
-	
-	if ps2_code1 = x"23" then
-		player1x <= player1x + 1; 
-		
-	elsif ps2_code1 = x"1C" then
-			player1x <= player1x - 1;
-			
-	elsif ps2_code1 = x"1D" then
-		   player1y <= player1y - 1;
-			
-	elsif ps2_code1 = x"1B" then
-		   player1y <= player1y + 1;
-	end if;
-	
-	if    player1x > 9 then
-		   player1x <= 0;
-	elsif player1x < 0 then
-			player1x <= 9;
-	end if;
-	
-	if    player1y > 9 then
-		   player1y <= 0;
-	elsif player1y < 0 then
-			player1y <= 9;
-	end if;
-	
-	end if;
-           end process;
+  https://github.com/wangy83/ECE-287-project/blob/34231cac9d26705f934947a027e9d0f979319baf/TicTacToe.vhd#L355-L399
 
 ****************   
 Because our game's rule is whoever get three of their balls in a row horizontally,slant or vertically in the 9x9 matrix.We set a,b,c,d,e,f,g,h,i as variables in 3x3 matrix inside of our chessboard.We set x,y as coordinates A="00"=0,b="01"=1......to I="22",the logic inside each letter is that when player 1 have chosen his/her position and locked in,the square will appear a blue ball,same logic as player 2,instead of displaying blue ball,it displays green ball,we used elsif logic to complement the idea.
