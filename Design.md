@@ -11,15 +11,7 @@ To list the signals,constants and import our keyboard and debounce codes.
 ********
 This code is the logic we used to draw the circle and printed on the screen
 ********
-        impure function circle(rx, ry, x, y, r : integer) return std_logic is
-	begin	
-        if (rx - x)**2 + (ry - y)**2 < r*r then
-        return '1';
-	else
-	return '0';
-	end if;
-	end circle;
-
+https://github.com/wangy83/ECE-287-project/blob/34231cac9d26705f934947a027e9d0f979319baf/TicTacToe.vhd#L66-L73
 
 ************
 This code is to display the colors of the squares and balls on screen,"111"represent color black, "000"represent color white, “011”as blue, "010"as green,when the reset button is pressed,the 9x9 matrix will display black,when reset is released it will turn white and when player press a button and move on the chessboard,once he/she choose a position it will appear blue ball,same logic as player 2,instead of displaying blue ball,player 2 will display green ball.
