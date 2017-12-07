@@ -1,0 +1,1 @@
+When we press down the button on the keyboard once, the chess will move two cells. That means there is an another rising clock edge comes out when we release the button, we don't know how to fix that. According to the information that I gained from online, there should only have one rising clock edge when I press down the button and then release it.
