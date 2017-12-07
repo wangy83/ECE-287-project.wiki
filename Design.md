@@ -2,20 +2,7 @@
 This part of code is state our input and output.
 ****
   
-    `Port ( CLK : in  STD_LOGIC;
-	   VGA_CLOCK : out STD_LOGIC;
-           RST : in  STD_LOGIC;
-	   p1_button,p2_button : in STD_LOGIC;
-	   PS2_CLK : in STD_LOGIC;
-	   PS2_DAT : in STD_LOGIC;
-	   move_left : in std_LOGIC;
-	   move_right: in std_LOGIC;
-	   move_up   : in std_LOGIC;
-	   move_down : in std_logic;
-           HSYNC : out  STD_LOGIC;
-           VSYNC : out  STD_LOGIC;
-           RGB : out  STD_LOGIC_VECTOR (2 downto 0)`
-    
+    https://github.com/wangy83/ECE-287-project/blob/34231cac9d26705f934947a027e9d0f979319baf/TicTacToe.vhd#L7-L21
 	   
 
 ****
