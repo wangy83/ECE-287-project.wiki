@@ -1,0 +1,2 @@
+
+As a result of our project,we have combined everything we learned from the class labs and logic from class,overall,this project is a very challenging one to both of us because in our design,we should not only using knowledge in class but also using sources from outside(internet,help from us).In the end,our small 'tic-tac-toe' game works great except some keyboard bugs.Thanks ECE 287 class for this opportunity!
