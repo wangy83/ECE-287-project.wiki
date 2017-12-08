@@ -1,4 +1,6 @@
 ****
+![](https://github.com/wangy83/ECE-287-project/blob/master/TicTacToe_diagram.jpg)
+****
 This part of code is state our input and output.
 ****
    https://github.com/wangy83/ECE-287-project/blob/34231cac9d26705f934947a027e9d0f979319baf/TicTacToe.vhd#L7-L21
